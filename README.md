@@ -105,9 +105,6 @@ ai-data-platform/
 
 ---
 
-## 🧠 面试准备要点
-
-### 这个项目能展示的能力
 
 | 能力 | 在项目中的体现 |
 |------|--------------|
@@ -120,9 +117,6 @@ ai-data-platform/
 | **LLM应用** | NL2SQL、RAG、Agent 编排、Prompt Engineering |
 | **工程化** | Streamlit、Docker、Git、模块化架构 |
 
-### 面试回答框架 (STAR)
-
-参考文档 `实习冲刺计划-AI智能数据分析平台.md` 中的详细面试题回答。
 
 ---
 
